@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Signup Form</title>
+  <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+
+ <form id="signup-form" novalidate>
+    <h2>Create Account</h2>
+
+    <div class="form-group">
+      <label for="name">Full Name<span aria-hidden="true">*</span></label>
+      <input type="text" id="name" name="name" required aria-required="true" placeholder="John Doe" />
+      <span class="error" id="name-error" aria-live="polite"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address<span aria-hidden="true">*</span></label>
+      <input type="email" id="email" name="email" required aria-required="true" placeholder="example@email.com"/>
+      <span class="error" id="email-error" aria-live="polite"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password<span aria-hidden="true">*</span></label>
+      <input type="password" id="password" name="password" required aria-required="true" placeholder="At least 8 characters"/>
+      <span class="error" id="password-error" aria-live="polite"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="confirm-password">Confirm Password<span aria-hidden="true">*</span></label>
+      <input type="password" id="confirm-password" name="confirm-password" required aria-required="true" placeholder="Re-enter password"/>
+      <span class="error" id="confirm-password-error" aria-live="polite"></span>
+    </div>
+
+    <button type="submit">Sign Up</button>
+  </form>
+
+<script src="Home.js"></script>
+</body>
+</html>
